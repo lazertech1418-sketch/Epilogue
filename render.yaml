@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: epilogue
+    runtime: python
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: TMDB_API_KEY
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
